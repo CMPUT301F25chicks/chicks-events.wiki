@@ -19,12 +19,21 @@
 | Delete profile if no longer wish to use the app      |               |
 
 ### Organizor
-| Responsibilities 	| Collaborators 	|
-|------------------	|---------------	|
-|                  	|               	|
-|                  	|               	|
-|                  	|               	|
-
+| Responsibilities                                                              | Collaborators |
+|-------------------------------------------------------------------------------|---------------|
+| Create then post new event                                                    | Entrant       |
+| Generate QR code that links to event description and event poster             | Event         |
+| Set a registration period                                                     | Notification  |
+| View list of entrants who joined event waiting list                           | User          |
+| Draw random entrants and replace if people cancel                             | Lottery       |
+| See on a map where entrants joined event waiting list from                    | QR Code       |
+| Enable/Disable geolocation requirement                                        |               |
+| Have choice to optionally limit number of entrants who can join waiting list. |               |
+| View list of invited, cancelled, final entrants                               |               |
+| Upload/Update event poster to details page for visual information             |               |
+| Export final list of enrolled entrants in CSV format.                         |               |
+| Send notification to all chosen, waiting list, selected, cancelled entrants   |               |
+| Cancel entrants that didnt sign up for event                                  |               |
 ### Admin
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
