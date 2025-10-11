@@ -71,6 +71,8 @@
 ### Lottery
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
-|                  	|               	|
-|                  	|               	|
-|                  	|               	|
+| Randomly select entrants from waiting list based on capacity | Event (provides waiting list and capacity) |
+| Handle declined invitations and redraw replacements          | Entrant (participates in draw)             |
+| Ensure fairness and randomness in selection                  | Organizer (initiates draw)                 |
+| Manage lottery criteria and sampling process                 | Notification (notifies chosen entrants)    |
+| Provide statistics about entrants and draws                  |                                            |
