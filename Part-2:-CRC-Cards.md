@@ -35,11 +35,13 @@
 | Send notification to all chosen, waiting list, selected, cancelled entrants   |               |
 | Cancel entrants that didnt sign up for event                                  |               |
 ### Admin
-| Responsibilities 	| Collaborators 	|
-|------------------	|---------------	|
-|                  	|               	|
-|                  	|               	|
-|                  	|               	|
+| Responsibilities                                                 | Collaborators |
+|------------------------------------------------------------------|---------------|
+| Remove Events, Profiles, Images                                  | Organizer     |
+| Browse Events, Profiles, Images                                  | Entrant       |
+| Remove images if necessary                                       | Event         |
+| Remove organizers that violate app policy                        | User          |
+| Review logs of all notifications sent to entrants by organizers. | Notification  |
 
 # Event
 | Responsibilities 	| Collaborators 	|
