@@ -3,8 +3,11 @@ Welcome to the chicks-events wiki!
 [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 We are aiming to design and implement a simple, attractive, and easy-to-use Android event-manger-app
 
-
-
-
+# Important Pages
 - [[Part 1: Group Members]]
 - [[Part 2: CRC Cards]]
+
+# Meetings
+- [[Meeting 0 ‐ Sep 25]]
+- [[Meeting 1 ‐ Oct 7]]
+- [[Meeting 2 ‐ Oct 9]]
