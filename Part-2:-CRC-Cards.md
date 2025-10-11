@@ -55,6 +55,7 @@
 | Allow export of final list in CSV format                                                             |                                               |   |   |   |
 ### QRCode
 | Responsibilities 	| Collaborators 	|
+|------------------	|---------------	|
 | Generate unique scannable QR code for each event               | Event (provides encoded data)                       |   |
 | Encode link to event details page                              | Entrant (scans QR code)                             |   |
 | Enable scanning to open event info or join waiting list        | Organizer (creates event, requests code generation) |   |
