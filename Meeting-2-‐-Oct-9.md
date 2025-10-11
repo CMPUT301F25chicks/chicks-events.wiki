@@ -8,7 +8,7 @@
 
 # Accomplished
 - Finished filling out Project Board (2.1) (most issues were on lab 4 tho :/)
-- Template for Figma Stories (2.2) [Hanh]
+- Template for Figma Stories (2.2) _"Hanh deserves Nobel Prize"_
 
 # Plans
 - Fix Issue location
