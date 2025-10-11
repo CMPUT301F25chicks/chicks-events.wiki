@@ -7,7 +7,7 @@
 - [x] Juan
 
 # Accomplished
-- Set up Github Repository
+- Set up Github Repository (Project Part 1)
 
 # Plans
 - Read over Project Part 2
