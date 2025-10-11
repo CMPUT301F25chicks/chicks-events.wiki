@@ -62,11 +62,12 @@
 | Validate QR codes to ensure they correspond to existing events |                                                     |   |
 ### Notification
 | Responsibilities 	| Collaborators 	|
-|------------------	|---------------	|
-|                  	|               	|
-|                  	|               	|
-|                  	|               	|
-
+| Send event updates to entrants and organizers              | Organizer (initiates notifications)        |
+|------------------------------------------------------------|--------------------------------------------|
+| Notify entrants when chosen (“win”) or not chosen (“lose”) | Entrant (receives notifications)           |
+| Send reminders, cancellations, or updates                  | Lottery (triggers selection notifications) |
+| Allow users to opt in/out of notifications                 | Admin (reviews notification logs)          |
+| Log all notifications for admin review                     |                                            |
 ### Lottery
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
