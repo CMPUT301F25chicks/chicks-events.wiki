@@ -6,11 +6,17 @@
 |                  	|               	|
 
 ### Entrant
-| Responsibilities 	| Collaborators 	|
-|------------------	|---------------	|
-|                  	|               	|
-|                  	|               	|
-|                  	|               	|
+| Responsibilities                                     | Collaborators |
+|------------------------------------------------------|---------------|
+| Join or Leave waiting lists for events               | Event         |
+| View events and filter by interest and availability  | Organizer     |
+| Provide personal information                         | Notification  |
+| View history of events registered for                | QR Code       |
+| Receive notifications                                | Lottery       |
+| Accept/Reject/Cancel invitations                     | User          |
+| Scan QR code to view event details                   |               |
+| Know how many entrants are on waiting list for event |               |
+| Delete profile if no longer wish to use the app      |               |
 
 ### Organizor
 | Responsibilities 	| Collaborators 	|
