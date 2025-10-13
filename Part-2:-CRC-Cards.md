@@ -45,7 +45,7 @@
 |  | FirebaseService  |
 |  | Authenticator|
 
-# Event
+### Event
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
 | Host a waiting list that holds entrants | Waiting List
@@ -59,10 +59,10 @@
 ### QRCode
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
-| Generate unique scannable QR code for each event               | Event (provides encoded data)                       |   |
-| Encode link to event details page                              | Entrant (scans QR code)                             |   |
-| Enable scanning to open event info or join waiting list        | Organizer (creates event, requests code generation) |   |
-| Validate QR codes to ensure they correspond to existing events |    FirebaseService                                                |   |
+| Generate unique scannable QR code for each event               | Event (provides encoded data)                       |   
+| Encode link to event details page                              | Entrant (scans QR code)                             |   
+| Enable scanning to open event info or join waiting list        | Organizer (creates event, requests code generation) |   
+| Validate QR codes to ensure they correspond to existing events | FirebaseService                                  |            
 ### Notification
 | Responsibilities 	| Collaborators 	|
 |------------------------------------------------------------|--------------------------------------------|
@@ -106,7 +106,7 @@
 | Manage waiting lists, selections, and acceptance statuses | Organizers |
 | Send and log notifications | Entrants |
 |  |Admin |
-|  | |
+
 
 
 
