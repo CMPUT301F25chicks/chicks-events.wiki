@@ -97,7 +97,7 @@
 | Manage role-based access (entrant / organizer / admin) | FirebaseService |
 | Communicate with Firebase Auth to create or validate tokens | |
 | Maintain current session state (who is logged in) | |
-| | FirebaseService|
+
 ### FirebaseService
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
