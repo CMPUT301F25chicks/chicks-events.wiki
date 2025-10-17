@@ -16,7 +16,7 @@
 | Accept/Reject/Cancel invitations                     | User          |
 | Scan QR code to view event details                   |FirebaseService|
 | Know how many entrants are on waiting list for event | Authenticator |
-| Delete profile if no longer wish to use the app      |               |
+| Delete profile if no longer wish to use the app      | Waiting List  |
 
 ### Organizor
 | Responsibilities                                                              | Collaborators |
@@ -29,7 +29,7 @@
 | See on a map where entrants joined event waiting list from                    | QR Code       |
 | Enable/Disable geolocation requirement                                        |FirebaseService|
 | Have choice to optionally limit number of entrants who can join waiting list. | Authenticator |
-| View list of invited, cancelled, final entrants                               |               |
+| View list of invited, cancelled, final entrants                               | Waiting List  |
 | Upload/Update event poster to details page for visual information             |               |
 | Export final list of enrolled entrants in CSV format.                         |               |
 | Send notification to all chosen, waiting list, selected, cancelled entrants   |               |
@@ -48,7 +48,7 @@
 ### Event
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
-| Host a waiting list that holds entrants | Waiting List
+| Host a waiting list that holds entrants | Waiting List|
 | Store event details (name, description, time, place, registration open/close dates, capacity, price) | Organizer (creates, updates, manages events)|  
 | Maintain references to organizer, entrants, and attendees                                            | Entrant (joins/leaves waiting list)          |
 | Handle event creation, update, and deletion                                                          | Lottery (selects attendees from waiting list) |   
@@ -71,6 +71,7 @@
 | Send reminders, cancellations, or updates                  | Lottery (triggers selection notifications) |
 | Allow users to opt in/out of notifications                 | Admin (reviews notification logs)          |
 | Log all notifications for admin review                     |  FirebaseService                           |
+| |Waiting List|
 ### Lottery
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
@@ -79,6 +80,7 @@
 | Ensure fairness and randomness in selection                  | Organizer (initiates draw)                 |
 | Manage lottery criteria and sampling process                 | Notification (notifies chosen entrants)    |
 | Provide statistics about entrants and draws                  | FirebaseService                            |
+| | Waiting List|
 ### Waiting List
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
@@ -94,18 +96,19 @@
 | Handle user login and logout | Entrant |
 | Generate or retrieve device-based IDs | Admin |
 | Verify credentials for organizers and admins | Organizers |
-| Manage role-based access (entrant / organizer / admin) | FirebaseService |
+| Manage role-based access (entrant/organizer/admin) | FirebaseService |
 | Communicate with Firebase Auth to create or validate tokens | |
 | Maintain current session state (who is logged in) | |
 
 ### FirebaseService
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
-| Interface with Firebase Realtime Database / Firestore / Storage | Authenticator |
-| CRUD operations for events, profiles, images. | Event |
+| Interface with Firebase Realtime Database/Firestore/Storage | Authenticator |
+| CRUD operations for events, profiles, and images. | Event |
 | Manage waiting lists, selections, and acceptance statuses | Organizers |
 | Send and log notifications | Entrants |
 |  |Admin |
+|  |Waiting List|
 
 
 
