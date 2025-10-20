@@ -1,5 +1,6 @@
 # User Interface Mockup
-![UI Mockup](https://github.com/user-attachments/assets/393622de-e5cb-47e3-8655-11f04be00da2)
+![UI Mockup P1](https://github.com/user-attachments/assets/3bd2078f-5a6f-41ba-b6a5-d3db3c45d890)
+![UI Mockup P2](https://github.com/user-attachments/assets/6de94b7f-8b0c-40f6-ad33-d69748329b64)
 
 # Storyboard
 ![CMPUT 301 Design (1)](https://github.com/user-attachments/assets/45a62a03-e29f-4043-b8bb-1c99f9468470)
