@@ -128,4 +128,54 @@
 | | Notification |
 | | WaitingList |
 
+# Databases
+
+### WaitingListDB
+| Responsibilities           | Collaborators |
+|----------------------------|---------------|
+| Add WaitingList            | WaitingList   |
+| Delete WaitingList         |               |
+| Update WaitingList Details |               |
+| Fetch WaitingList Details  |               |
+
+### UserDB
+| Responsibilities    | Collaborators |
+|---------------------|---------------|
+| Add User            | User          |
+| Delete User         |               |
+| Update User Details |               |
+| Fetch User Details (isAdmin or List of Events they are an organizor of)  |               |
+
+### EntrantDB
+| Responsibilities    | Collaborators |
+|---------------------|---------------|
+| Add Entrant            | Entrant |
+| Delete Entrant         |               |
+| Update Entrant Details |               |
+| Fetch Entrant Details  |               |
+
+### OrganizorDB
+| Responsibilities    | Collaborators |
+|---------------------|---------------|
+| Add Organizor | Organizor |
+| Delete Organizor         |               |
+| Update Organizor Details |               |
+| Fetch Organizor Details  |               |
+
+### AdminDB
+| Responsibilities    | Collaborators |
+|---------------------|---------------|
+| Add Admin | Admin |
+| Delete Admin |               |
+| Update Admin Details |               |
+| Fetch Admin Details  |               |
+
+### EventDB
+| Responsibilities    | Collaborators |
+|---------------------|---------------|
+| Add Event | Event |
+| Delete Event |               |
+| Update Event Details |               |
+| Fetch Event Details  |               |
+
 
