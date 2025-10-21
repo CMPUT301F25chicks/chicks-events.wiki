@@ -7,6 +7,7 @@ We are aiming to design and implement a simple, attractive, and easy-to-use Andr
 - [[Part 1: Group Members]]
 - [[Part 2: CRC Cards]]
 - [[Part 3: UI Mockup and Storyboard]]
+- [[Part 4: Backlog]]
 
 # Meetings
 - [[Meeting 0 ‐ Sep 25]]
