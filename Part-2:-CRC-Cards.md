@@ -134,7 +134,7 @@
 | Responsibilities           | Collaborators |
 |----------------------------|---------------|
 | Add WaitingList            | WaitingList   |
-| Delete WaitingList         |               |
+| Delete WaitingList         | FirebaseService              |
 | Update WaitingList Details |               |
 | Fetch WaitingList Details  |               |
 
@@ -142,7 +142,7 @@
 | Responsibilities    | Collaborators |
 |---------------------|---------------|
 | Add User            | User          |
-| Delete User         |               |
+| Delete User         |  FirebaseService             |
 | Update User Details |               |
 | Fetch User Details (isAdmin or List of Events they are an organizor of)  |               |
 
@@ -150,7 +150,7 @@
 | Responsibilities    | Collaborators |
 |---------------------|---------------|
 | Add Entrant            | Entrant |
-| Delete Entrant         |               |
+| Delete Entrant         | FirebaseService              |
 | Update Entrant Details |               |
 | Fetch Entrant Details  |               |
 
@@ -158,7 +158,7 @@
 | Responsibilities    | Collaborators |
 |---------------------|---------------|
 | Add Organizor | Organizor |
-| Delete Organizor         |               |
+| Delete Organizor         | FirebaseService              |
 | Update Organizor Details |               |
 | Fetch Organizor Details  |               |
 
@@ -166,7 +166,7 @@
 | Responsibilities    | Collaborators |
 |---------------------|---------------|
 | Add Admin | Admin |
-| Delete Admin |               |
+| Delete Admin |   FirebaseService            |
 | Update Admin Details |               |
 | Fetch Admin Details  |               |
 
@@ -174,7 +174,7 @@
 | Responsibilities    | Collaborators |
 |---------------------|---------------|
 | Add Event | Event |
-| Delete Event |               |
+| Delete Event |  FirebaseService             |
 | Update Event Details |               |
 | Fetch Event Details  |               |
 
