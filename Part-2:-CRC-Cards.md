@@ -1,8 +1,8 @@
 # User
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
-|                  	|               	|
-|                  	|               	|
+| User's role can be admin (boolean attribute) | Event |
+| Contain a list of events they are an organizor of |               	|
 |                  	|               	|
 
 ### Entrant
