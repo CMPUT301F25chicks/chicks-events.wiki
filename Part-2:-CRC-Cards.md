@@ -1,4 +1,4 @@
-# User
+# User (superclass)
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
 | User's role can be admin (boolean attribute) | Event |
@@ -56,13 +56,15 @@
 | Track registration status (open, closed, lottery completed)                                          | Admin (can remove or browse events)           |  
 | Allow export of final list in CSV format                                                             | QRCode (links to event details)                                               |   
 | | FirebaseService|
+
 ### QRCode
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
 | Generate unique scannable QR code for each event               | Event (provides encoded data)                       |   
 | Encode link to event details page                              | Entrant (scans QR code)                             |   
 | Enable scanning to open event info or join waiting list        | Organizer (creates event, requests code generation) |   
-| Validate QR codes to ensure they correspond to existing events | FirebaseService                                  |            
+| Validate QR codes to ensure they correspond to existing events | FirebaseService                                  |   
+         
 ### Notification
 | Responsibilities 	| Collaborators 	|
 |------------------------------------------------------------|--------------------------------------------|
@@ -72,6 +74,7 @@
 | Allow users to opt in/out of notifications                 | Admin (reviews notification logs)          |
 | Log all notifications for admin review                     |  FirebaseService                           |
 | |Waiting List|
+
 ### Lottery
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
@@ -81,6 +84,7 @@
 | Manage lottery criteria and sampling process                 | Notification (notifies chosen entrants)    |
 | Provide statistics about entrants and draws                  | FirebaseService                            |
 | | Waiting List|
+
 ### Waiting List
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
@@ -90,6 +94,7 @@
 | Provide the list to the lottery drawing | Organizer |
 | Handle replacement availability if someone declines | Notification |
 | | FirebaseService|
+
 ### Authenticator
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
@@ -105,11 +110,22 @@
 |------------------	|---------------	|
 | Interface with Firebase Realtime Database/Firestore/Storage | Authenticator |
 | CRUD operations for events, profiles, and images. | Event |
-| Manage waiting lists, selections, and acceptance statuses | Organizers |
-| Send and log notifications | Entrants |
+| Manage waiting lists, selections, and acceptance statuses | Organizer |
+| Send and log notifications | Entrant |
 |  |Admin |
 |  |Waiting List|
 
-
+### Fragment
+| Responsibilities 	| Collaborators 	|
+|------------------	|---------------	|
+| Display login/signup, profiles, events, images | User |
+| Receive input from users | Event |
+|  | Organizer |
+|  | Entrant |
+|  |Admin |
+|  |Waiting List|
+| | QRCode |
+| | Notification |
+| | WaitingList |
 
 
