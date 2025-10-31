@@ -14,4 +14,7 @@ We are aiming to design and implement a simple, attractive, and easy-to-use Andr
 - [[Meeting 1 ‐ Oct 7]]
 - [[Meeting 2 ‐ Oct 9]]
 - [[Meeting 3 ‐ Oct 16]]
+- [[Meeting 4 ‐ Oct 23]]
+- [[Meeting 5 ‐ Oct 29]]
+- [[Meeting 6 ‐ Oct 30]]
 
