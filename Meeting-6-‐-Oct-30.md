@@ -9,9 +9,11 @@
 # Accomplished
 - Meeting with TA
 - Feedback on our Project Part 2
+- Start on UI
+- Basic Database read/write
 
 # Plans
 - Start on UML
-- Start on UI
+- Continue UI
 - Connect UI to Classes
 - Connect Database to Classes
