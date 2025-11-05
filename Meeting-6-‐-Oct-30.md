@@ -11,4 +11,7 @@
 - Feedback on our Project Part 2
 
 # Plans
-- Start implementing user stories and start on UI
+- Start on UML
+- Start on UI
+- Connect UI to Classes
+- Connect Database to Classes
