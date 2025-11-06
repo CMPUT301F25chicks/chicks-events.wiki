@@ -1,1 +1,1 @@
-[UML.drawio (1).pdf](https://github.com/user-attachments/files/23384481/UML.drawio.1.pdf)
+<img width="1900" height="2466" alt="UML drawio" src="https://github.com/user-attachments/assets/c92b0f3c-3346-4c56-8545-76de9a5cec54" />
