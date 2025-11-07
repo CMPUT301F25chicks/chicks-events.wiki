@@ -7,12 +7,13 @@
 - [x] Juan
 
 # Accomplished
-- Basic methods that interact with Database
-- Finished functionality for ~10 user stories
-- Write a few tests
+- Basic methods that interact with Database (Jordan, Jinn, Juan, Eric)
+- Finished functionality for ~10 user stories (Jordan, Jinn, Juan, Eric)
+- Wrote a few tests (Jinn, Dung)
+- Started on UML (Eric)
 
 # Plans
-- Start on UML
-- Continue UI
-- Connect UI to Classes
-- Write more Tests
+- Continue on UML (Eric)
+- Continue UI (Hanh, Dung)
+- Connect UI to Classes (Jordan, Hanh, Juan, Jinn)
+- Write more Tests (Jinn, Hanh, Dung, Juan)
