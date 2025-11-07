@@ -7,12 +7,11 @@
 - [x] Juan
 
 # Accomplished
-- Finished functionality for ~18 user stories
-- Made a few more UI fragment
-- Write a few tests
+- Finished functionality for ~18 user stories (Eric, Jordan, Juan, Jinn)
+- Made a few more UI fragment (Hanh, Dung)
+- Wrote a few tests (Jinn, Dung)
 
 # Plans
-- Start on UML
-- Continue UI
-- Connect UI to Classes
-- Connect Database to Classes
+- Continue on UML (Eric)
+- Continue UI (Hanh, Dung)
+- Connect UI to Classes (Jordan, Hanh, Juan)
