@@ -7,13 +7,13 @@
 - [x] Juan
 
 # Accomplished
-- Meeting with TA
+- Meeting with TA (All)
 - Feedback on our Project Part 2
-- Start on UI
-- Basic Database read/write
+- Start on UI (Hanh, Dung)
+- Basic Database read/write (Jordan)
 
 # Plans
-- Start on UML
-- Continue UI
-- Connect UI to Classes
-- Connect Database to Classes
+- Start on UML (Eric)
+- Continue UI (Hanh, Dung)
+- Connect UI to Classes (Jordan, Jinn, Juan, Hanh)
+- Connect Database to Classes (Jordan, Jinn, Juan, Hanh)
