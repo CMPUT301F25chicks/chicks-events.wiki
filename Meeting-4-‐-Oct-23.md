@@ -7,8 +7,8 @@
 - [x] Juan
 
 # Accomplished
-- Meeting with TA
-- Change Halfway checkpoint user stories
+- Meeting with TA(All)
+- Change Halfway checkpoint user stories(Jinn)
 
 # Plans
-- Start Project Part 3
+- Start Project Part 3(All)
