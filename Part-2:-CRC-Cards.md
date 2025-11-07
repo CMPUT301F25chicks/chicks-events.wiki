@@ -97,15 +97,6 @@
 | Handle replacement availability if someone declines | Notification |
 | | FirebaseService|
 
-### Authenticator
-| Responsibilities 	| Collaborators 	|
-|------------------	|---------------	|
-| Handle user login and logout | Entrant |
-| Generate or retrieve device-based IDs | Admin |
-| Verify credentials for organizers and admins | Organizers |
-| Manage role-based access (entrant/organizer/admin) | FirebaseService |
-| Communicate with Firebase Auth to create or validate tokens | |
-| Maintain current session state (who is logged in) | |
 
 ### FirebaseService
 | Responsibilities 	| Collaborators 	|
