@@ -1,9 +1,11 @@
 # User (superclass)
 | Responsibilities 	| Collaborators 	|
 |------------------	|---------------	|
-| User's role can be admin (boolean attribute) | Event |
-| Contain a list of events they are an organizor of |               	|
-|                  	|               	|
+| Represent an app user and their relations (joined events, notifications, flags like opt‑in) |FirebaseService (roots: "User", "Event", "Notification")|
+| Discover/filter events (e.g., by tags) and read event data | Event|
+|Join/leave waiting lists; read notifications; simple profile persistence|WaitingList|
+||Notification|
+||Entrant|
 
 ### Entrant
 | Responsibilities                                     | Collaborators |
