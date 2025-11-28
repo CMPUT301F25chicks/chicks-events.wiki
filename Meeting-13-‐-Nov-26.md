@@ -7,8 +7,7 @@
 - [x] Juan
 
 # Accomplished
-- Each of us finished user stories that we were responsible for.
-- 
+- Started on UI/Unit tests
 
 # Plans
 - Continue on Unit tests(All of us)
